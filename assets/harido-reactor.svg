@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Harido-san Engineering Division</title>
+  <desc id="desc">A futuristic cyan reactor-inspired engineering emblem with a dark technical interface.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050a13"/>
+      <stop offset=".55" stop-color="#0a1626"/>
+      <stop offset="1" stop-color="#07101b"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b8f7ff"/>
+      <stop offset=".45" stop-color="#20d9ff"/>
+      <stop offset="1" stop-color="#0873c8"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop offset="0" stop-color="#eaffff" stop-opacity="1"/>
+      <stop offset=".22" stop-color="#4be7ff" stop-opacity=".95"/>
+      <stop offset=".62" stop-color="#078bce" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#06243c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#4ccfff" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="380" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#grid)"/>
+  <path d="M25 30H1175M25 350H1175" stroke="#35dfff" stroke-opacity=".35"/>
+  <path d="M25 30V80M1175 300V350" stroke="#35dfff" stroke-opacity=".65" stroke-width="2"/>
+  <g fill="#70eaff" font-family="monospace" letter-spacing="3">
+    <text x="62" y="67" font-size="13">H//S  —  ENGINEERING DIVISION</text>
+    <text x="62" y="320" font-size="11" opacity=".7">SYSTEMS • INTELLIGENCE • SECURITY</text>
+    <text x="1138" y="67" font-size="11" text-anchor="end" opacity=".75">BUILD // ITERATE // DEPLOY</text>
+  </g>
+  <g fill="#f1fbff" font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="157" font-size="51" font-weight="800" letter-spacing="1">HARIDO-SAN</text>
+    <text x="63" y="204" font-size="23" font-weight="600" fill="#58defa" letter-spacing="4">ENGINEERING THE FUTURE.</text>
+    <text x="64" y="247" font-size="14" fill="#a8c5d7">AI  /  COMPUTER ENGINEERING  /  CYBERSECURITY</text>
+  </g>
+  <g transform="translate(930 190)" filter="url(#glow)">
+    <circle r="133" fill="none" stroke="#1bbce9" stroke-opacity=".22" stroke-width="1"/>
+    <circle r="118" fill="none" stroke="#37dfff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="4 9"/>
+    <circle r="99" fill="none" stroke="url(#cyan)" stroke-width="4"/>
+    <circle r="83" fill="none" stroke="#60eaff" stroke-opacity=".55" stroke-width="1"/>
+    <circle r="67" fill="url(#core)"/>
+    <path d="M0-92 25-25 92 0 25 25 0 92-25 25-92 0-25-25Z" fill="none" stroke="url(#cyan)" stroke-width="3"/>
+    <path d="M0-54 15-15 54 0 15 15 0 54-15 15-54 0-15-15Z" fill="none" stroke="#baf8ff" stroke-width="2"/>
+    <circle r="22" fill="#bdfbff"/>
+    <circle r="11" fill="#fff"/>
+    <g stroke="#7eeeff" stroke-width="3">
+      <path d="M0-133V-115M0 115V133M-133 0H-115M115 0H133"/>
+      <path d="M-94-94-81-81M81 81 94 94M94-94 81-81M-81 81-94 94"/>
+    </g>
+  </g>
+  <g stroke="#1ed8ff" stroke-opacity=".55" fill="none">
+    <path d="M760 78H850L875 103"/>
+    <path d="M760 302H842L864 280"/>
+    <path d="M1010 92H1110"/>
+    <path d="M1030 288H1135"/>
+  </g>
+  <g fill="#72eaff" font-family="monospace" font-size="10" letter-spacing="2">
+    <text x="1098" y="84" text-anchor="end">CORE: STABLE</text>
+    <text x="1125" y="306" text-anchor="end">POWER: 100%</text>
+  </g>
+</svg>
