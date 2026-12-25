@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harido-san.github.io/portfolio/sitemap.xml
