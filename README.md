@@ -1,4 +1,7 @@
 <div align="center">
+
+[![Open Portfolio](https://img.shields.io/badge/OPEN-LIVE_PORTFOLIO-07111b?style=for-the-badge&logo=googlechrome&logoColor=55e7ff&labelColor=07111b&color=087eaa)](https://Harido-san.github.io/portfolio/)
+
   <img src="assets/harido-reactor.svg" alt="Harido-san Engineering Division — futuristic reactor-inspired banner" width="100%" />
   <br />
   <img src="assets/jarvis-console.svg" alt="J.A.R.V.I.S.-inspired engineering operations console showing AI, cybersecurity, autonomous systems, and software divisions" width="100%" />
