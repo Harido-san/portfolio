@@ -199,3 +199,48 @@ button { color: inherit; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .js-ready .reveal { opacity: 1; transform: none; }
 }
+
+/* ARC REACTOR POWER DISTRIBUTION */
+.reactor-frame { isolation: isolate; }
+.energy-links { position:absolute; inset:0; width:100%; height:100%; z-index:1; overflow:visible; pointer-events:none; }
+.channel-bases path { fill:none; stroke:rgba(85,231,255,.16); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.energy-stream { fill:none; stroke:url(#channel-gradient); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:12 20; animation: energy-flow 2.8s linear infinite; opacity:.95; }
+.stream-two { animation-delay:-.7s; animation-duration:3.2s; }
+.stream-three { animation-delay:-1.4s; animation-duration:2.5s; }
+.stream-four { animation-delay:-2s; animation-duration:3.5s; }
+.channel-nodes circle { fill:#dffcff; stroke:var(--cyan); stroke-width:2; filter:drop-shadow(0 0 5px var(--cyan)); transform-box:fill-box; transform-origin:center; animation: node-charge 2s ease-in-out infinite; }
+.channel-nodes circle:nth-child(2) { animation-delay:.45s; }
+.channel-nodes circle:nth-child(3) { animation-delay:.9s; }
+.channel-nodes circle:nth-child(4) { animation-delay:1.35s; }
+.reactor-core { animation: core-breath 3.2s ease-in-out infinite; }
+.reactor-frame::before { animation-duration:32s; }
+.reactor-frame::after { box-shadow:0 0 35px rgba(85,231,255,.04), inset 0 0 25px rgba(85,231,255,.035); }
+.power-feed { display:inline-flex; align-items:center; gap:7px; color:var(--cyan); }
+.power-feed i { width:6px; height:6px; display:inline-block; border-radius:50%; background:var(--cyan); box-shadow:0 0 10px var(--cyan); animation: node-charge 1.4s ease-in-out infinite; }
+.distribution-rail { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:11px 14px; margin:0 0 15px; border:1px solid rgba(85,231,255,.18); border-left:2px solid var(--cyan); background:linear-gradient(90deg,rgba(85,231,255,.08),rgba(85,231,255,.015)); color:#8eb6c7; font:9px var(--mono); letter-spacing:.12em; position:relative; overflow:hidden; }
+.distribution-rail::after { content:""; position:absolute; top:0; bottom:0; left:-25%; width:20%; background:linear-gradient(90deg,transparent,rgba(85,231,255,.15),transparent); transform:skewX(-20deg); animation: rail-scan 5s ease-in-out infinite; }
+.distribution-rail b { color:var(--cyan); font-weight:400; white-space:nowrap; }
+.capability-grid { position:relative; }
+.capability-card { position:relative; overflow:hidden; }
+.capability-card::before { content:""; position:absolute; top:0; left:22px; width:42px; height:1px; background:var(--cyan); box-shadow:0 0 10px var(--cyan); transform:scaleX(.35); transform-origin:left; opacity:.55; transition:transform .4s ease, opacity .4s ease; }
+.capability-card::after { content:""; position:absolute; top:0; right:22px; width:5px; height:5px; border-radius:50%; background:var(--cyan); box-shadow:0 0 9px var(--cyan); opacity:.35; }
+.capability-card:hover::before, .capability-card.is-powered::before { transform:scaleX(1); opacity:1; }
+.capability-card.is-powered::after { animation: node-charge 1.8s ease-in-out infinite; opacity:1; }
+.project-card { position:relative; }
+.project-card::before { content:""; position:absolute; z-index:2; top:0; left:22px; width:52px; height:1px; background:var(--cyan); box-shadow:0 0 9px var(--cyan); transform:scaleX(.25); transform-origin:left; opacity:.45; transition:transform .4s ease,opacity .4s ease; }
+.project-card.is-powered::before, .project-card:hover::before { transform:scaleX(1); opacity:1; }
+.project-visual::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(115deg,transparent 35%,rgba(85,231,255,.08) 50%,transparent 65%); transform:translateX(-120%); }
+.project-card.is-powered .project-visual::after { animation: module-scan 1.4s ease-out both; }
+.project-rail { margin-top:26px; }
+@keyframes energy-flow { to { stroke-dashoffset:-64; } }
+@keyframes node-charge { 0%,100% { opacity:.55; transform:scale(.8); } 50% { opacity:1; transform:scale(1.35); } }
+@keyframes core-breath { 0%,100% { filter:drop-shadow(0 0 18px rgba(85,231,255,.65)); } 50% { filter:drop-shadow(0 0 34px rgba(85,231,255,1)); } }
+@keyframes rail-scan { 0%,25% { left:-25%; } 70%,100% { left:120%; } }
+@keyframes module-scan { to { transform:translateX(120%); } }
+@media (max-width:720px) {
+  .distribution-rail { align-items:flex-start; flex-direction:column; gap:4px; font-size:8px; }
+  .energy-links { inset:2%; width:96%; height:96%; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .energy-stream,.channel-nodes circle,.reactor-core,.power-feed i,.distribution-rail::after { animation:none !important; }
+}
