@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Harido-san JARVIS Engineering Operations Dashboard</title>
+<desc id="desc">A fictional futuristic engineering dashboard showing AI, cybersecurity, autonomous systems, and software engineering focus areas.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050a13"/><stop offset="1" stop-color="#0b1b2b"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0873c8"/><stop offset=".5" stop-color="#55e7ff"/><stop offset="1" stop-color="#0873c8"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#55e7ff" stroke-opacity=".07"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="430" rx="20" fill="url(#bg)"/><rect width="1200" height="430" rx="20" fill="url(#grid)"/>
+<rect x="22" y="22" width="1156" height="386" rx="14" fill="none" stroke="#1c8bb5" stroke-opacity=".55"/>
+<path d="M22 82H1178" stroke="url(#line)" stroke-width="2"/>
+<g font-family="monospace" fill="#75eaff">
+<text x="52" y="56" font-size="17" letter-spacing="3">H//S  J.A.R.V.I.S. ENGINEERING CONSOLE</text>
+<text x="1145" y="55" font-size="12" text-anchor="end">INTERFACE // 01</text>
+<text x="52" y="112" font-size="11" letter-spacing="2" opacity=".7">OPERATIONS OVERVIEW</text>
+</g>
+<g font-family="Arial, sans-serif">
+<g transform="translate(52 140)">
+<rect width="260" height="206" rx="10" fill="#0b1d2d" stroke="#1b91bd"/>
+<circle cx="130" cy="66" r="31" fill="none" stroke="#39dfff" stroke-width="2" filter="url(#glow)"/>
+<path d="M130 42 143 66 130 90 117 66Z" fill="#55e7ff" fill-opacity=".75"/>
+<text x="130" y="130" fill="#eafaff" font-size="17" font-weight="700" text-anchor="middle">AI SYSTEMS</text>
+<text x="130" y="158" fill="#8eb8cc" font-size="12" text-anchor="middle">ML • LLMs • Intelligent apps</text>
+<text x="130" y="185" fill="#55e7ff" font-family="monospace" font-size="10" text-anchor="middle">RESEARCH / BUILD / TEST</text>
+</g>
+<g transform="translate(330 140)">
+<rect width="260" height="206" rx="10" fill="#0b1d2d" stroke="#1b91bd"/>
+<path d="M130 36 162 49V76C162 97 146 112 130 120 114 112 98 97 98 76V49Z" fill="none" stroke="#55e7ff" stroke-width="3" filter="url(#glow)"/>
+<path d="m116 77 10 10 20-23" fill="none" stroke="#baf8ff" stroke-width="3"/>
+<text x="130" y="148" fill="#eafaff" font-size="17" font-weight="700" text-anchor="middle">CYBERSECURITY</text>
+<text x="130" y="174" fill="#8eb8cc" font-size="12" text-anchor="middle">Ethical hacking • Defense</text>
+</g>
+<g transform="translate(608 140)">
+<rect width="260" height="206" rx="10" fill="#0b1d2d" stroke="#1b91bd"/>
+<circle cx="130" cy="73" r="37" fill="none" stroke="#55e7ff" stroke-width="2"/>
+<path d="M130 36V110M93 73H167M104 47 156 99M156 47 104 99" stroke="#55e7ff" stroke-opacity=".8" stroke-width="2"/>
+<circle cx="130" cy="73" r="8" fill="#c4faff"/>
+<text x="130" y="148" fill="#eafaff" font-size="17" font-weight="700" text-anchor="middle">AUTONOMOUS</text>
+<text x="130" y="174" fill="#8eb8cc" font-size="12" text-anchor="middle">UAV • UGV • Robotics</text>
+</g>
+<g transform="translate(886 140)">
+<rect width="260" height="206" rx="10" fill="#0b1d2d" stroke="#1b91bd"/>
+<rect x="92" y="38" width="76" height="62" rx="6" fill="none" stroke="#55e7ff" stroke-width="2"/>
+<path d="M105 55H155M105 67H145M105 79H151M130 100V112M111 112H149" stroke="#55e7ff" stroke-width="2"/>
+<text x="130" y="148" fill="#eafaff" font-size="17" font-weight="700" text-anchor="middle">SOFTWARE</text>
+<text x="130" y="174" fill="#8eb8cc" font-size="12" text-anchor="middle">Development • Automation</text>
+</g>
+</g>
+<path d="M52 374H1146" stroke="#1c8bb5" stroke-opacity=".5"/>
+<g fill="#70eaff" font-family="monospace" font-size="11" letter-spacing="1.5">
+<text x="54" y="395">DIRECTIVE: IMAGINE / ENGINEER / EXECUTE</text>
+<text x="1145" y="395" text-anchor="end">HARIDO-SAN // ENGINEERING DIVISION</text>
+</g>
+</svg>
