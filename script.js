@@ -98,3 +98,21 @@ if ("IntersectionObserver" in window && !reduceMotion) {
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
+
+
+/* Power distribution: energize each module as it enters the viewport. */
+const poweredModules = document.querySelectorAll(".capability-card, .project-card");
+if ("IntersectionObserver" in window && !reduceMotion) {
+  const powerObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const index = Array.from(poweredModules).indexOf(entry.target);
+        window.setTimeout(() => entry.target.classList.add("is-powered"), Math.max(0, index % 4) * 130);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.25 });
+  poweredModules.forEach((module) => powerObserver.observe(module));
+} else {
+  poweredModules.forEach((module) => module.classList.add("is-powered"));
+}
