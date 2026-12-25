@@ -1,6 +1,8 @@
 <div align="center">
   <img src="assets/harido-reactor.svg" alt="Harido-san Engineering Division — futuristic reactor-inspired banner" width="100%" />
   <br />
+  <img src="assets/jarvis-console.svg" alt="J.A.R.V.I.S.-inspired engineering operations console showing AI, cybersecurity, autonomous systems, and software divisions" width="100%" />
+  <br />
   <a href="https://github.com/Harido-san">
     <img src="https://img.shields.io/badge/GitHub-Harido--san-0b1420?style=for-the-badge&logo=github&logoColor=55e7ff" alt="GitHub profile" />
   </a>
