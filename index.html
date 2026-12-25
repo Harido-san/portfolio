@@ -62,6 +62,32 @@
       <div class="hero-visual reveal" aria-label="Harido-san arc reactor engineering artwork">
         <div class="visual-topline"><span>CORE SYSTEMS</span><span class="live-label"><span class="pulse-dot"></span> STABLE</span></div>
         <div class="reactor-frame">
+          <svg class="energy-links" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+            <defs>
+              <filter id="channel-glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              <linearGradient id="channel-gradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1688b9"/>
+                <stop offset=".5" stop-color="#e5fdff"/>
+                <stop offset="1" stop-color="#55e7ff"/>
+              </linearGradient>
+            </defs>
+            <g class="channel-bases">
+              <path d="M200 200 V82 L166 48"/>
+              <path d="M200 200 H318 L352 166"/>
+              <path d="M200 200 V318 L166 352"/>
+              <path d="M200 200 H82 L48 166"/>
+            </g>
+            <g class="channel-energy" filter="url(#channel-glow)">
+              <path class="energy-stream stream-one" d="M200 200 V82 L166 48"/>
+              <path class="energy-stream stream-two" d="M200 200 H318 L352 166"/>
+              <path class="energy-stream stream-three" d="M200 200 V318 L166 352"/>
+              <path class="energy-stream stream-four" d="M200 200 H82 L48 166"/>
+            </g>
+            <g class="channel-nodes">
+              <circle cx="166" cy="48" r="4"/><circle cx="352" cy="166" r="4"/>
+              <circle cx="166" cy="352" r="4"/><circle cx="48" cy="166" r="4"/>
+            </g>
+          </svg>
           <div class="reactor-orbit orbit-one"></div>
           <div class="reactor-orbit orbit-two"></div>
           <div class="reactor-orbit orbit-three"></div>
@@ -71,7 +97,7 @@
           <div class="orbit-label label-bottom">SYSTEMS</div>
           <div class="orbit-label label-left">AUTONOMY</div>
         </div>
-        <div class="visual-bottomline"><span>H//S — ENGINEERING THE FUTURE</span><span>v.01</span></div>
+        <div class="visual-bottomline"><span>H//S — ENGINEERING THE FUTURE</span><span class="power-feed"><i></i> POWER BUS / 4 CHANNELS</span></div>
       </div>
     </section>
 
@@ -113,6 +139,7 @@
         <h2>Capabilities & <span>interests.</span></h2>
         <p class="section-summary">A multidisciplinary toolkit, with an emphasis on learning deeply and building responsibly.</p>
       </div>
+      <div class="distribution-rail" aria-hidden="true"><span>REACTOR CORE // POWER DISTRIBUTION</span><b>04 CHANNELS STABLE</b></div>
       <div class="capability-grid">
         <article class="capability-card reveal">
           <div class="card-top"><span class="card-number">01</span><span class="line-icon">◈</span></div>
@@ -156,6 +183,7 @@
           <button class="filter-button" type="button" data-filter="autonomy" aria-pressed="false">Autonomy</button>
         </div>
       </div>
+      <div class="distribution-rail project-rail" aria-hidden="true"><span>LIVE DATA BUS // PROJECT OPERATIONS</span><b>4 MODULES CONNECTED</b></div>
       <div class="project-grid" id="project-grid">
         <article class="project-card panel reveal" data-category="ai software">
           <div class="project-visual project-visual-ai"><span class="project-code">OP / 001</span><div class="signal-rings"><i></i><i></i><i></i><b>AI</b></div><span class="visual-caption">AD SIGNAL ANALYSIS</span></div>
